@@ -1,0 +1,42 @@
+SEARCHING AND TEXT PROCESSING REPORT
+====================================
+1. Find TXT files:
+/home/vboxuser/OS_Project/documents/renamed_file.txt
+/home/vboxuser/OS_Project/documents/file1.txt
+/home/vboxuser/OS_Project/documents/sample_text.txt
+/home/vboxuser/OS_Project/reports/file1.txt
+/home/vboxuser/OS_Project/reports/search_report.txt
+/home/vboxuser/OS_Project/backups/move_me.txt
+2. Grep results:
+1:Linux is an operating system.
+2:Ubuntu is based on Linux.
+3:Linux supports multiple users.
+4:Bash is used in Linux.
+5:Ubuntu is a Linux distribution.
+7:Linux is powerful.
+3. First three lines:
+Linux is an operating system.
+Ubuntu is based on Linux.
+Linux supports multiple users.
+4. Last three lines:
+Ubuntu is a Linux distribution.
+Programming is interesting.
+Linux is powerful.
+5. Sorted lines:
+Bash is used in Linux.
+Linux is an operating system.
+Linux is powerful.
+Linux supports multiple users.
+Programming is interesting.
+Ubuntu is a Linux distribution.
+Ubuntu is based on Linux.
+6. Unique lines:
+      1 Bash is used in Linux.
+      1 Linux is an operating system.
+      1 Linux is powerful.
+      1 Linux supports multiple users.
+      1 Programming is interesting.
+      1 Ubuntu is a Linux distribution.
+      1 Ubuntu is based on Linux.
+7. Word count:
+  7  30 189 /home/vboxuser/OS_Project/documents/sample_text.txt

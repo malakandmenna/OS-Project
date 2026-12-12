@@ -1,0 +1,7 @@
+Linux is an operating system.
+Ubuntu is based on Linux.
+Linux supports multiple users.
+Bash is used in Linux.
+Ubuntu is a Linux distribution.
+Programming is interesting.
+Linux is powerful.
