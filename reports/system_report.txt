@@ -6,7 +6,7 @@
 vboxuser
 
 2. CURRENT DATE AND TIME
-Mon Dec 14 08:45:40 AM UTC 2026
+Mon Dec 14 11:02:22 AM UTC 2026
 
 3. HOSTNAME
 test
@@ -16,26 +16,26 @@ test
 
 5. DISK SPACE INFORMATION
 Filesystem      Size  Used Avail Use% Mounted on
-tmpfs           680M  1.8M  678M   1% /run
+tmpfs           680M  2.0M  678M   1% /run
 /dev/sda2        25G  8.8G   15G  38% /
-tmpfs           1.7G  4.0K  1.7G   1% /dev/shm
-tmpfs           1.7G  4.1M  1.7G   1% /tmp
-/dev/sr0         51M   51M     0 100% /run/media/vboxuser/VBox_GAs_7.2.20
-none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           1.7G     0  1.7G   0% /dev/shm
 none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
-tmpfs           340M  4.1M  336M   2% /run/user/1000
+tmpfs           1.7G  8.0K  1.7G   1% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+tmpfs           340M  104K  340M   1% /run/user/1000
+/dev/sr0         51M   51M     0 100% /run/media/vboxuser/VBox_GAs_7.2.20
 
 6. MEMORY INFORMATION
                total        used        free      shared  buff/cache   available
-Mem:           3.3Gi       2.7Gi       171Mi       200Mi       811Mi       587Mi
+Mem:           3.3Gi       2.0Gi       118Mi        61Mi       1.4Gi       1.4Gi
 Swap:             0B          0B          0B
 
 7. RUNNING PROCESSES
     PID TTY          TIME CMD
-  30455 pts/1    00:00:00 bash
-  30805 pts/1    00:00:00 bash
-  30808 pts/1    00:00:00 bash
-  30814 pts/1    00:00:00 ps
+   6523 pts/2    00:00:00 bash
+   6776 pts/2    00:00:00 bash
+   6779 pts/2    00:00:00 bash
+   6785 pts/2    00:00:00 ps
 
 ====================================
          REPORT COMPLETED
