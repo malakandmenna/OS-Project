@@ -3,10 +3,20 @@ SEARCHING AND TEXT PROCESSING REPORT
 1. Find TXT files:
 /home/vboxuser/OS_Project/documents/renamed_file.txt
 /home/vboxuser/OS_Project/documents/file1.txt
+/home/vboxuser/OS_Project/documents/malak_and_menna.txt
 /home/vboxuser/OS_Project/documents/sample_text.txt
+/home/vboxuser/OS_Project/documents/file.txt
+/home/vboxuser/OS_Project/documents/permissions_test/file1.txt
+/home/vboxuser/OS_Project/documents/permissions_test/file2.txt
+/home/vboxuser/OS_Project/restore_test_20261214_043419/documents/file1.txt
+/home/vboxuser/OS_Project/restore_test_20261212_032614/documents/file1.txt
+/home/vboxuser/OS_Project/reports/system_report.txt
 /home/vboxuser/OS_Project/reports/file1.txt
 /home/vboxuser/OS_Project/reports/search_report.txt
 /home/vboxuser/OS_Project/backups/move_me.txt
+/home/vboxuser/OS_Project/restore_test_20261212_033327/documents/file1.txt
+/home/vboxuser/OS_Project/git_notes.txt
+/home/vboxuser/OS_Project/restore_test_20261214_043719/documents/file1.txt
 2. Grep results:
 1:Linux is an operating system.
 2:Ubuntu is based on Linux.
